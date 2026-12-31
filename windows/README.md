@@ -21,9 +21,10 @@ Then apply the files from `windows/`:
 | `terminal/settings.json` | `%LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState` |
 | `flow-launcher/Settings.json` | `%USERPROFILE%\scoop\persist\flow-launcher\UserData\Settings` |
 | `flow-launcher/Kanagawa Dragon.xaml` | `%USERPROFILE%\scoop\persist\flow-launcher\UserData\Themes` |
-| `accent-colour.reg` | Double-click to import |
 
 Close Windows Terminal before copying its settings, and delete `state.json` from the same folder. Otherwise it hides the NixOS profile.
+
+Accent colour is `#907338`
 
 ## NixOS on WSL
 
