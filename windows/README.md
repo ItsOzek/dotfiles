@@ -61,6 +61,7 @@ sudo nixos-rebuild switch --flake ~/dotfiles#wsl \
 
 ## Updates
 
-- `scoop update *` to updates all packages installed on windows
-- `update` to update and rebuild nixos
-- `wt-update` to update Windows terminal
+- `scoop update *`: Updates all packages installed on Windows
+- `rebuild` Rebuilds NixOS
+- `update`: Updates NixOS lockfile
+- `wt-update`: Updates Windows terminal
