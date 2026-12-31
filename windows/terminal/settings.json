@@ -4,7 +4,7 @@
     "actions": [],
     "copyFormatting": "none",
     "copyOnSelect": false,
-    "defaultProfile": "{91290200-d63a-578e-b44a-762c66541f90}",
+    "defaultProfile": "NixOS",
     "keybindings":
     [
         {
@@ -47,13 +47,6 @@
         },
         "list":
         [
-            {
-                "guid": "{91290200-d63a-578e-b44a-762c66541f90}",
-                "hidden": false,
-                "name": "NixOS",
-                "source": "Microsoft.WSL",
-                "startingDirectory": "//wsl.localhost/NixOS/home/nixos"
-            },
             {
                 "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
                 "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
