@@ -34,7 +34,6 @@
       rebuild = "nixos-rebuild switch --sudo --flake ~/dotfiles#wsl";
       update = "nix flake update --flake ~/dotfiles && rebuild";
       wt-update = "winget.exe upgrade --id Microsoft.WindowsTerminal --exact --source winget";
-      sync = "git -C ~/dotfiles pull --rebase && git -C ~/dotfiles push";
     };
   };
   users.users.nixos.shell = pkgs.zsh;
